@@ -1,4 +1,4 @@
-# AGI Atlas
+# NeuralPath
 
 A reading-first, single-file curriculum and career guide spanning **70 topics** across three tracks, where every concept lives in one canonical home topic:
 
@@ -8,8 +8,12 @@ A reading-first, single-file curriculum and career guide spanning **70 topics** 
 
 ## Features
 
-- **Structured checklists:** Clean subtopic checklists per topic saved automatically in browser `localStorage` (`agi-atlas-progress-v3`, with one-time migration from earlier versions).
-- **Projects, Interviews & Career:** 15 benchmarked project blueprints, 35 structured interview prompts, and evidence-first career templates across all three tracks.
+- **Chapter map** with 136 reading ranges, 75 video selections and one application question per topic.
+- **Topic completion and undo** saved in browser local storage. Existing progress automatically carries over on the same origin.
+- **Interview** with 35 spoken answer outlines and follow-up questions.
+- **Projects** with 15 builds, comparisons and portfolio evidence.
+- **Career** with 7 guides, including LinkedIn, resumes and outreach.
+- Press `/` to search. The sun or moon button switches between light and dark modes. Use the track selector above the page title to change tracks.
 
 ## Run Locally
 
