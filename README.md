@@ -8,8 +8,7 @@ A reading-first, single-file curriculum and career guide spanning **70 topics** 
 
 ## Features
 
-- **Reading-first resources:** Every topic links directly to unique primary documentation, textbooks, and foundational papers.
-- **Progress checkboxes:** Plain subtopic checklists saved automatically in browser `localStorage` (`agi-atlas-progress-v3`, with one-time migration from earlier versions).
+- **Structured checklists:** Clean subtopic checklists per topic saved automatically in browser `localStorage` (`agi-atlas-progress-v3`, with one-time migration from earlier versions).
 - **Projects, Interviews & Career:** 15 benchmarked project blueprints, 35 structured interview prompts, and evidence-first career templates across all three tracks.
 
 ## Run Locally
