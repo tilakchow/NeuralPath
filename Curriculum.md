@@ -58,6 +58,7 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [PostgreSQL · Tutorial](https://www.postgresql.org/docs/current/tutorial.html)
 - [PostgreSQL · Window functions](https://www.postgresql.org/docs/current/tutorial-window.html)
 - [Redis · Data types](https://redis.io/docs/latest/develop/data-types/)
+- [SQLBolt · Interactive SQL lessons](https://sqlbolt.com/)
 
 ## 4. Backend APIs & integrations
 
@@ -78,6 +79,12 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [Python · asyncio](https://docs.python.org/3/library/asyncio.html)
 - [Pydantic · Models](https://docs.pydantic.dev/latest/concepts/models/)
 
+### See also
+
+- [Eng 14 · Structured outputs & tool engineering](#roadmap/0/13)
+- [Eng 16 · MCP, integrations & agent skills](#roadmap/0/15)
+- [Eng 24 · AI security & reliability engineering](#roadmap/0/23)
+
 ## 5. Math for machine learning
 
 - [ ] Functions, logarithms and exponents
@@ -93,6 +100,12 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 
 - [Dive into Deep Learning · Preliminaries](https://d2l.ai/chapter_preliminaries/index.html)
 - [NumPy · Quickstart](https://numpy.org/doc/stable/user/quickstart.html)
+
+### See also
+
+- [Res 2 · Linear algebra for research](#roadmap/1/1)
+- [Res 3 · Calculus & automatic differentiation](#roadmap/1/2)
+- [Res 4 · Probability & random variables](#roadmap/1/3)
 
 ## 6. Data preparation & experiments
 
@@ -124,7 +137,7 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 
 ### Reading & docs
 
-- [Google · Data and model pipelines](https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring)
+- [Google · Production ML systems](https://developers.google.com/machine-learning/crash-course/production-ml-systems)
 - [scikit-learn · Preprocessing](https://scikit-learn.org/stable/modules/preprocessing.html)
 
 ## 8. Machine learning fundamentals
@@ -146,6 +159,10 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [An Introduction to Statistical Learning · Free book](https://www.statlearning.com/)
 - [scikit-learn · User guide](https://scikit-learn.org/stable/user_guide.html)
 
+### See also
+
+- [Res 8 · Statistical learning theory](#roadmap/1/7)
+
 ## 9. Deep learning & neural networks
 
 - [ ] Weights, biases and activations
@@ -164,6 +181,11 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [PyTorch · Learn the basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html)
 - [Dive into Deep Learning · Multilayer perceptrons](https://d2l.ai/chapter_multilayer-perceptrons/index.html)
 
+### See also
+
+- [Res 3 · Calculus & automatic differentiation](#roadmap/1/2)
+- [Res 9 · Training dynamics](#roadmap/1/8)
+
 ## 10. Language models & LLM APIs
 
 - [ ] Tokenization and subwords
@@ -179,8 +201,12 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 ### Reading & docs
 
 - [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)
-- [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
 - [Hugging Face · LLM course text](https://huggingface.co/learn/llm-course/chapter1/1)
+
+### See also
+
+- [Res 14 · Transformer architecture research](#roadmap/1/13)
+- [Res 15 · Language model pretraining](#roadmap/1/14)
 
 ## 11. Prompt engineering
 
@@ -219,7 +245,7 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 
 - [ ] Document parsing, OCR and metadata
 - [ ] Chunk size, overlap and boundaries
-- [ ] Embeddings and similarity metrics
+- [ ] Choosing an embedding model and similarity metric for retrieval
 - [ ] Exact search and HNSW
 - [ ] pgvector and vector databases
 - [ ] BM25 and hybrid retrieval
@@ -234,6 +260,10 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [Retrieval-Augmented Generation](https://arxiv.org/abs/2005.11401)
 - [pgvector · Indexes and hybrid search](https://github.com/pgvector/pgvector)
 
+### See also
+
+- [Res 22 · Multilingual & code-switched retrieval](#roadmap/1/21)
+
 ## 14. Structured outputs & tool engineering
 
 - [ ] JSON schemas and enums
@@ -242,14 +272,18 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [ ] Tool descriptions and arguments
 - [ ] Tool selection and execution
 - [ ] Approvals for write actions
-- [ ] Duplicate prevention
+- [ ] Idempotency keys for write tools
 - [ ] Pagination and bounded results
-- [ ] Error handling and retries
+- [ ] Tool error contracts and when not to retry
 
 ### Reading & docs
 
 - [OpenAI · Structured outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
 - [Anthropic · Writing tools for agents](https://www.anthropic.com/research/writing-tools-for-agents)
+
+### See also
+
+- [Eng 4 · Backend APIs & integrations](#roadmap/0/3)
 
 ## 15. Agent engineering & workflows
 
@@ -285,6 +319,10 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [MCP · Architecture overview](https://modelcontextprotocol.io/docs/learn/architecture)
 - [MCP Python SDK · First steps](https://py.sdk.modelcontextprotocol.io/get-started/first-steps/)
 - [Agent Skills · Specification](https://agentskills.io/specification)
+
+### See also
+
+- [Eng 4 · Backend APIs & integrations](#roadmap/0/3)
 
 ## 17. Agent memory & state management
 
@@ -338,6 +376,10 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [OpenAI · Agent evaluation guide](https://developers.openai.com/api/docs/guides/agent-evals)
 - [Evidently AI · Ranking & retrieval metrics](https://www.evidentlyai.com/ranking-metrics/evaluating-recommender-systems)
 
+### See also
+
+- [Res 23 · Controlled experiments & analysis](#roadmap/1/22)
+
 ## 20. Observability & LLM operations
 
 - [ ] Logs, metrics, traces and spans
@@ -362,7 +404,6 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [ ] Full and parameter-efficient fine-tuning
 - [ ] LoRA rank and scaling
 - [ ] QLoRA and mixed precision
-- [ ] Gradient accumulation
 - [ ] Evaluation and catastrophic forgetting
 - [ ] Experiment tracking and model registries
 - [ ] Distribution drift and retraining
@@ -372,6 +413,10 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [Hugging Face · PEFT documentation](https://huggingface.co/docs/transformers/peft)
 - [LoRA paper](https://arxiv.org/abs/2106.09685)
 - [QLoRA paper](https://arxiv.org/abs/2305.14314)
+
+### See also
+
+- [Res 17 · Post-training & alignment](#roadmap/1/16)
 
 ## 22. Inference engineering
 
@@ -388,6 +433,11 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 
 - [vLLM · Optimization and tuning](https://docs.vllm.ai/en/stable/configuration/optimization/)
 - [How to Scale Your Model · Inference](https://jax-ml.github.io/scaling-book/inference/)
+
+### See also
+
+- [HW 16 · AI inference on accelerators](#roadmap/2/15)
+- [HW 17 · Quantization & edge inference](#roadmap/2/16)
 
 ## 23. Deployment & cloud engineering
 
@@ -416,13 +466,17 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [ ] Personal data redaction
 - [ ] Least privilege and secret management
 - [ ] Dependency and MCP server review
-- [ ] Isolation and approval policies
+- [ ] Sandbox and network isolation
 - [ ] Circuit breakers and recovery
 
 ### Reading & docs
 
 - [OWASP · Generative AI risks](https://genai.owasp.org/llm-top-10/)
 - [Google SRE · Handling overload](https://sre.google/sre-book/handling-overload/)
+
+### See also
+
+- [Eng 4 · Backend APIs & integrations](#roadmap/0/3)
 
 ## 25. AI system design
 
@@ -439,7 +493,7 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 ### Reading & docs
 
 - [Google · Rules of ML](https://developers.google.com/machine-learning/guides/rules-of-ml/)
-- [Google SRE · Online book](https://sre.google/sre-book/table-of-contents/)
+- [Google SRE · Service Level Objectives](https://sre.google/sre-book/service-level-objectives/)
 - [ML Test Score paper](https://research.google/pubs/the-ml-test-score-a-rubric-for-ml-production-readiness-and-technical-debt-reduction/)
 
 # AI Research
@@ -473,8 +527,15 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 
 ### Reading & docs
 
-- [Mathematics for Machine Learning · Chapters 2–4 and 10](https://mml-book.github.io/)
+- [Mathematics for Machine Learning · Ch. 2–4 & 10 (Ch. 5→Res 3, Ch. 6→Res 5, Ch. 7→Res 7)](https://mml-book.github.io/)
 - [Deep Learning · Linear algebra](https://www.deeplearningbook.org/contents/linear_algebra.html)
+
+### See also
+
+- [Eng 5 · Math for machine learning](#roadmap/0/4)
+- [Res 3 · Calculus & autodiff (MML Ch. 5 vector calculus)](#roadmap/1/2)
+- [Res 5 · Statistical inference (MML Ch. 6 probability)](#roadmap/1/4)
+- [Res 7 · Optimization theory (MML Ch. 7 continuous optimization)](#roadmap/1/6)
 
 ## 3. Calculus & automatic differentiation
 
@@ -489,8 +550,13 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 
 ### Reading & docs
 
-- [Mathematics for Machine Learning · Vector calculus](https://mml-book.github.io/)
 - [PyTorch · Autograd mechanics](https://docs.pytorch.org/docs/stable/notes/autograd.html)
+
+### See also
+
+- [Eng 5 · Math for machine learning](#roadmap/0/4)
+- [Eng 9 · Deep learning & neural networks](#roadmap/0/8)
+- [Res 2 · Linear algebra for research (MML Ch. 5 vector calculus)](#roadmap/1/1)
 
 ## 4. Probability & random variables
 
@@ -509,6 +575,10 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [Deep Learning · Probability and information theory](https://www.deeplearningbook.org/contents/prob.html)
 - [Introduction to Probability · Online textbook](https://probabilitycourse.com/)
 
+### See also
+
+- [Eng 5 · Math for machine learning](#roadmap/0/4)
+
 ## 5. Statistical inference
 
 - [ ] Population and sampling units
@@ -524,7 +594,10 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 ### Reading & docs
 
 - [OpenIntro Statistics · Free textbook](https://www.openintro.org/book/os/)
-- [Mathematics for Machine Learning · Probability and models](https://mml-book.github.io/)
+
+### See also
+
+- [Res 2 · Linear algebra for research (MML Ch. 6 probability & models)](#roadmap/1/1)
 
 ## 6. Information theory
 
@@ -540,7 +613,6 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 ### Reading & docs
 
 - [Dive into Deep Learning · Information theory](https://d2l.ai/chapter_appendix-mathematics-for-deep-learning/information-theory.html)
-- [Deep Learning · Information theory](https://www.deeplearningbook.org/contents/prob.html)
 
 ## 7. Optimization theory
 
@@ -556,7 +628,10 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 ### Reading & docs
 
 - [Boyd and Vandenberghe · Convex Optimization](https://web.stanford.edu/~boyd/cvxbook/)
-- [Mathematics for Machine Learning · Continuous optimization](https://mml-book.github.io/)
+
+### See also
+
+- [Res 2 · Linear algebra for research (MML Ch. 7 continuous optimization)](#roadmap/1/1)
 
 ## 8. Statistical learning theory
 
@@ -575,6 +650,10 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [Stanford CS229 · Learning theory notes](https://cs229.stanford.edu/notes2019fall/cs229-notes4.pdf)
 - [Foundations of Machine Learning · Course text](https://cs.nyu.edu/~mohri/mlbook/)
 
+### See also
+
+- [Eng 8 · Machine learning fundamentals](#roadmap/0/7)
+
 ## 9. Training dynamics
 
 - [ ] Initialization and gradient flow
@@ -592,6 +671,10 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [Deep Learning · Optimization for training](https://www.deeplearningbook.org/contents/optimization.html)
 - [Adam · Original paper](https://arxiv.org/abs/1412.6980)
 - [Decoupled Weight Decay Regularization](https://arxiv.org/abs/1711.05101)
+
+### See also
+
+- [Eng 9 · Deep learning & neural networks](#roadmap/0/8)
 
 ## 10. Representation learning
 
@@ -612,7 +695,7 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 ## 11. Vision & multimodal learning
 
 - [ ] Convolution and receptive fields
-- [ ] Residual networks
+- [ ] ResNet for vision (skip connections in convolutional nets)
 - [ ] Patch embeddings
 - [ ] Vision transformers
 - [ ] Image and text encoders
@@ -680,6 +763,10 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [Grouped-query attention](https://arxiv.org/abs/2305.13245)
 - [Switch Transformers](https://arxiv.org/abs/2101.03961)
 
+### See also
+
+- [Eng 10 · Language models & LLM APIs](#roadmap/0/9)
+
 ## 15. Language model pretraining
 
 - [ ] Corpus composition and licensing
@@ -699,12 +786,16 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [The FineWeb datasets](https://arxiv.org/abs/2406.17557)
 - [Llama 2 technical report](https://arxiv.org/abs/2307.09288)
 
+### See also
+
+- [Eng 10 · Language models & LLM APIs](#roadmap/0/9)
+
 ## 16. Reinforcement learning
 
 - [ ] Markov decision processes
 - [ ] Discounted returns
 - [ ] Value functions and Bellman equations
-- [ ] Dynamic programming
+- [ ] Dynamic programming for MDPs
 - [ ] Monte Carlo and temporal difference learning
 - [ ] Q-learning and exploration
 - [ ] Policy gradients and REINFORCE
@@ -720,22 +811,23 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 ## 17. Post-training & alignment
 
 - [ ] Supervised fine-tuning
-- [ ] Instruction datasets
-- [ ] Low-rank adaptation
 - [ ] Preference pairs and reward models
 - [ ] RLHF and KL regularization
 - [ ] Direct preference optimization
 - [ ] Verifiable rewards
 - [ ] Test-time scaling and reasoning models
 - [ ] Reward hacking and length bias
-- [ ] Capability regression
+- [ ] Measuring alignment tax on benchmark suites
 
 ### Reading & docs
 
 - [InstructGPT](https://arxiv.org/abs/2203.02155)
 - [Direct Preference Optimization](https://arxiv.org/abs/2305.18290)
 - [DeepSeek-R1 · Reasoning via RL](https://arxiv.org/abs/2501.12948)
-- [LoRA](https://arxiv.org/abs/2106.09685)
+
+### See also
+
+- [Eng 21 · Fine-tuning & ML operations](#roadmap/0/20)
 
 ## 18. Interpretability & robustness
 
@@ -785,8 +877,6 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 ### Reading & docs
 
 - [JMLR · Improving reproducibility](https://jmlr.org/papers/v22/20-303.html)
-- [Lost in the Middle](https://aclanthology.org/2024.tacl-1.9/)
-- [Attribute or Abstain](https://arxiv.org/abs/2407.07799)
 
 ## 21. Research questions & data design
 
@@ -802,7 +892,6 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 ### Reading & docs
 
 - [Datasheets for Datasets](https://arxiv.org/abs/1803.09010)
-- [NeurIPS paper checklist](https://neurips.cc/public/guides/PaperChecklist)
 
 ## 22. Multilingual & code-switched retrieval
 
@@ -810,7 +899,7 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [ ] Non-Latin scripts and Romanization
 - [ ] Code-switching and transliteration
 - [ ] Machine translation artifacts
-- [ ] Query rewriting and intent preservation
+- [ ] Intent preservation when queries are translated or transliterated
 - [ ] Identifier and entity preservation
 - [ ] Matched queries across languages
 - [ ] Cross-domain retrieval benchmarks
@@ -820,6 +909,10 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [IndicIRSuite](https://aclanthology.org/2024.acl-short.46/)
 - [BEIR retrieval benchmark](https://arxiv.org/abs/2104.08663)
 - [Language preference in multilingual RAG](https://arxiv.org/abs/2509.13930)
+
+### See also
+
+- [Eng 13 · Retrieval engineering & RAG](#roadmap/0/12)
 
 ## 23. Controlled experiments & analysis
 
@@ -836,9 +929,12 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 ### Reading & docs
 
 - [ACL · Statistical significance testing in NLP](https://aclanthology.org/P18-1128/)
-- [NeurIPS · Experimental reporting](https://neurips.cc/public/guides/PaperChecklist)
 
-## 24. Scientific writing & reproducibility
+### See also
+
+- [Eng 19 · Evaluation engineering](#roadmap/0/18)
+
+## 24. Scientific writing & responsible release
 
 - [ ] Contribution statements
 - [ ] Related work and fair comparison
@@ -860,7 +956,7 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [ ] Venue selection
 - [ ] Reviewer criteria
 - [ ] Technical rebuttals
-- [ ] Revision and replication packages
+- [ ] Revision plans and rebuttal timelines
 - [ ] Collaborator roles
 - [ ] Research talks and oral defense
 - [ ] Follow-up hypotheses
@@ -869,7 +965,6 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 ### Reading & docs
 
 - [NeurIPS · Reviewer guidelines](https://neurips.cc/Conferences/2025/ReviewerGuidelines)
-- [JMLR · Reproducibility program](https://jmlr.org/papers/v22/20-303.html)
 
 # Hardware & Chips
 
@@ -886,7 +981,6 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 ### Reading & docs
 
 - [Lessons in Electric Circuits · Direct current](https://www.ibiblio.org/kuphaldt/electricCircuits/DC/index.html)
-- [Lessons in Electric Circuits · Digital signals](https://www.ibiblio.org/kuphaldt/electricCircuits/Digital/index.html)
 
 ## 2. Semiconductors & CMOS
 
@@ -917,7 +1011,7 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 
 ### Reading & docs
 
-- [Berkeley CS61C · Course notes](https://notes.cs61c.org/)
+- [Berkeley CS61C · Number representation](https://notes.cs61c.org/content/number-rep)
 - [NVIDIA · Floating point and IEEE 754](https://docs.nvidia.com/cuda/floating-point/index.html)
 
 ## 4. Combinational logic
@@ -933,8 +1027,8 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 
 ### Reading & docs
 
-- [Lessons in Electric Circuits · Digital circuits](https://www.ibiblio.org/kuphaldt/electricCircuits/Digital/index.html)
-- [HDLBits · Combinational logic](https://hdlbits.01xz.net/wiki/Problem_sets)
+- [Lessons in Electric Circuits · Combinational logic](https://www.ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_9.html)
+- [Berkeley CS61C · Combinational logic](https://notes.cs61c.org/content/sds-combinational-logic)
 
 ## 5. Sequential logic & timing
 
@@ -949,8 +1043,8 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 
 ### Reading & docs
 
-- [Lessons in Electric Circuits · Sequential logic](https://www.ibiblio.org/kuphaldt/electricCircuits/Digital/index.html)
-- [Berkeley CS61C · Synchronous digital systems](https://notes.cs61c.org/)
+- [Lessons in Electric Circuits · Multivibrators and flip-flops](https://www.ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_10.html)
+- [Berkeley CS61C · Synchronous digital systems & state](https://notes.cs61c.org/content/sds-state)
 
 ## 6. C and C++ for systems
 
@@ -982,7 +1076,7 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 
 ### Reading & docs
 
-- [Berkeley CS61C · RISC-V and CPU design](https://notes.cs61c.org/)
+- [Berkeley CS61C · CPU datapath & RISC-V](https://notes.cs61c.org/content/datapath/)
 - [RISC-V · RV32I specification](https://docs.riscv.org/reference/isa/unpriv/rv32.html)
 
 ## 8. Memory hierarchy & operating systems
@@ -999,7 +1093,7 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 ### Reading & docs
 
 - [Berkeley · Direct-mapped caches](https://notes.cs61c.org/content/caches-ii/direct-mapped/)
-- [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/)
+- [OSTEP · Virtual memory and paging](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf)
 
 ## 9. Parallel architecture
 
@@ -1014,8 +1108,8 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 
 ### Reading & docs
 
-- [OSTEP · Concurrency chapters](https://pages.cs.wisc.edu/~remzi/OSTEP/)
-- [Berkeley CS61C · Parallelism](https://notes.cs61c.org/)
+- [OSTEP · Concurrency and threads](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf)
+- [Berkeley CS61C · Parallelism (MIMD/TLP)](https://notes.cs61c.org/content/parallel-tlp)
 
 ## 10. Performance measurement
 
@@ -1046,7 +1140,6 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 
 ### Reading & docs
 
-- [NVIDIA · CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/)
 - [GPU performance background](https://docs.nvidia.com/deeplearning/performance/dl-performance-gpu-background/index.html)
 
 ## 12. CUDA programming
@@ -1063,7 +1156,6 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 ### Reading & docs
 
 - [NVIDIA · CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/)
-- [CUDA Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/)
 
 ## 13. GPU memory & kernel tuning
 
@@ -1072,7 +1164,6 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [ ] Coalesced accesses
 - [ ] Bank conflicts
 - [ ] Pinned memory and transfer overlap
-- [ ] Tiling and reuse
 - [ ] Numerical tolerances
 - [ ] Nsight Compute metrics
 
@@ -1080,6 +1171,11 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 
 - [CUDA Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/)
 - [Nsight Compute · Profiling guide](https://docs.nvidia.com/nsight-compute/ProfilingGuide/)
+
+### See also
+
+- [HW 14 · Matrix multiplication & attention kernels](#roadmap/2/13)
+- [HW 15 · Compilers & Triton](#roadmap/2/14)
 
 ## 14. Matrix multiplication & attention kernels
 
@@ -1097,6 +1193,10 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [NVIDIA · Matrix multiplication guide](https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html)
 - [FlashAttention paper](https://arxiv.org/abs/2205.14135)
 
+### See also
+
+- [HW 13 · GPU memory & kernel tuning](#roadmap/2/12)
+
 ## 15. Compilers & Triton
 
 - [ ] Source code and intermediate representations
@@ -1105,7 +1205,6 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [ ] Lowering and code generation
 - [ ] Triton program IDs
 - [ ] Block pointers and masks
-- [ ] Kernel fusion
 - [ ] Autotuning and specialization
 
 ### Reading & docs
@@ -1113,22 +1212,25 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 - [Triton · Written tutorials](https://triton-lang.org/main/getting-started/tutorials/)
 - [LLVM · MLIR Toy tutorial](https://mlir.llvm.org/docs/Tutorials/Toy/)
 
+### See also
+
+- [HW 13 · GPU memory & kernel tuning](#roadmap/2/12)
+
 ## 16. AI inference on accelerators
 
 - [ ] Weight and activation memory
-- [ ] Prefill and decoding
 - [ ] KV cache allocation
-- [ ] Continuous batching
 - [ ] PagedAttention
-- [ ] Prefix reuse
 - [ ] Request scheduling
-- [ ] First-token and inter-token latency
 - [ ] Throughput under memory limits
 
 ### Reading & docs
 
-- [How to Scale Your Model · Inference](https://jax-ml.github.io/scaling-book/inference/)
 - [PagedAttention paper](https://arxiv.org/abs/2309.06180)
+
+### See also
+
+- [Eng 22 · Inference engineering](#roadmap/0/21)
 
 ## 17. Quantization & edge inference
 
@@ -1145,6 +1247,10 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 
 - [ONNX Runtime · Model quantization](https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html)
 - [TensorRT documentation](https://docs.nvidia.com/deeplearning/tensorrt/latest/)
+
+### See also
+
+- [Eng 22 · Inference engineering](#roadmap/0/21)
 
 ## 18. Distributed training systems
 
@@ -1194,14 +1300,13 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 ### Reading & docs
 
 - [Ready/valid interface design](https://fpgacpu.ca/fpga/handshake.html)
-- [Yosys · Hardware synthesis documentation](https://yosyshq.readthedocs.io/projects/yosys/en/latest/)
 
 ## 21. Design verification
 
 - [ ] Verification plans
 - [ ] Directed and randomized tests
 - [ ] Python reference models
-- [ ] Testbenches and scoreboards
+- [ ] Self-checking scoreboards and reference-model comparison
 - [ ] Assertions and functional coverage
 - [ ] Waveform debugging
 - [ ] Formal properties and bounded proofs
@@ -1234,8 +1339,8 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 
 - [ ] Lookup tables and flip-flops
 - [ ] Block RAM and DSP slices
-- [ ] Hardware synthesis
-- [ ] Pin and clock constraints
+- [ ] FPGA technology mapping to LUTs
+- [ ] Pin and I/O constraints (XDC)
 - [ ] Place and route
 - [ ] Bitstreams
 - [ ] Resource utilization
@@ -1265,7 +1370,7 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 ## 25. Timing, signoff & hardware research
 
 - [ ] Critical paths and slack
-- [ ] Setup and hold analysis
+- [ ] Reading setup/hold slack reports in OpenSTA
 - [ ] Process, voltage and temperature corners
 - [ ] Design rule checking and layout versus schematic
 - [ ] Power, performance and area
@@ -1278,4 +1383,4 @@ A reading-first curriculum across AI Engineering, AI Research, and Hardware & Ch
 
 - [OpenSTA · Static timing analysis](https://github.com/The-OpenROAD-Project/OpenSTA)
 - [OpenROAD documentation](https://openroad.readthedocs.io/en/latest/)
-- [MLPerf Inference · Benchmark definitions](https://docs.mlcommons.org/inference/benchmarks/)
+- [MLPerf Inference · Benchmark documentation](https://docs.mlcommons.org/inference/)
