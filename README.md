@@ -8,12 +8,12 @@ A reading-first, single-file curriculum and career guide spanning **70 topics** 
 
 ## Features
 
-- **Chapter map** with 136 reading ranges, 75 video selections and one application question per topic.
-- **Topic completion and undo** saved in browser local storage. Existing progress automatically carries over on the same origin.
+- **Study order** with 209 unique resources across 70 topics. Each lesson lists its resources once in the same order as Curriculum.md.
+- **Topic completion** is saved in this browser. Check each starred resource in Study, or either option under Choose one. Optional resources and skill checklists do not affect completion. Uncheck a required item to undo.
 - **Interview** with 35 spoken answer outlines and follow-up questions.
 - **Projects** with 15 builds, comparisons and portfolio evidence.
 - **Career** with 7 guides, including LinkedIn, resumes and outreach.
-- Press `/` to search. The sun or moon button switches between light and dark modes. Use the track selector above the page title to change tracks.
+- Press `/` to search. The sun or moon button switches between light and dark modes. Choose a learning path below the page title on Roadmap, Interview or Projects. Use Study for resources, Checklist to record skills, and Practice for an exercise.
 
 ## Run Locally
 
