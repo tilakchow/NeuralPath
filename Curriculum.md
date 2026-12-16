@@ -1,6 +1,6 @@
 # NeuralPath
 
-A reading-first curriculum across AI Engineering, AI Research, and Hardware & Chips.
+A reading-first curriculum across AI Engineering, AI Research, Hardware & Chips, and Sales.
 
 Complete the starred resources in each topic. When marked **★ Choose one**, either option counts. All other resources are optional.
 
@@ -568,3 +568,236 @@ Find a negative slack value in a timing report and identify the failing path.
 2. **★ Required** · [Timing analysis examples](https://openroad.readthedocs.io/en/latest/main/openroad/sta/doc/Examples.html) — OpenSTA · docs · Advanced · Timing analysis using SDF → multiple modes and scenes
 3. Optional · [Gate Resizer](https://openroad.readthedocs.io/en/latest/main/openroad/rsz/README.html) — OpenROAD project · docs · Advanced · Compare setup and hold repair options and inspect the effect on slack.
 4. Optional · [Benchmark documentation](https://docs.mlcommons.org/inference/) — MLPerf Inference · docs · Advanced · Overview → pick one workload and read its performance and accuracy requirements
+
+# Sales
+
+## 1. Sales from first contact to follow-up
+
+Start with a backpack you own. Ask a friend about their last trip, show one useful feature and ask for a decision. Write down what they did at each step and where you guessed.
+
+1. **★ Required** · [Steps in the personal selling process](https://openstax.org/books/principles-marketing/pages/15-3-steps-in-the-personal-selling-process) — OpenStax · textbook · Beginner · Draw the steps from memory and add one observable buyer action to each.
+2. Optional · [Inbound sales certification](https://academy.hubspot.com/courses/inbound-sales) — HubSpot Academy · video course · Beginner · Use the Identify, Connect, Explore and Advise lessons for extra practice. Free account required.
+3. Optional · [Drivers of sales performance](https://link.springer.com/article/10.1007/s11747-010-0211-8) — Verbeke, Dietz & Verwaal · research · Advanced · Read the abstract for evidence on product knowledge and adaptability. Full text may require access.
+
+<details><summary>Check your work</summary>
+
+Can your friend name the problem and the feature that helps? “I sent the price” is your action. “They asked for the warranty” is buyer evidence.
+
+</details>
+
+## 2. How buyers decide
+
+Interview someone about their last purchase. Ask what changed, which alternatives they considered and what nearly stopped them. Read your summary back and correct one assumption.
+
+1. **★ Required** · [The consumer purchasing decision process](https://openstax.org/books/principles-marketing/pages/3-3-the-consumer-purchasing-decision-process) — OpenStax · textbook · Beginner · Map a recent purchase from need recognition through the experience after buying.
+2. Optional · [Ethical issues in personal selling](https://openstax.org/books/principles-marketing/pages/15-7-ethical-issues-in-personal-selling-and-sales-promotion) — OpenStax · textbook · Beginner · Find a situation where a seller should advise against purchasing.
+
+<details><summary>Check your work</summary>
+
+A useful note includes a trigger, an alternative and a concern in the buyer’s own words. Label any motive they did not confirm as a guess.
+
+</details>
+
+## 3. Customer segments & targeting
+
+Compare a bakery taking orders by chat with one that sells only in store. Pick a group for a photo service. List five prospects and one public observation per business. Mark each unverified need as a guess.
+
+1. **★ Required** · [Market segmentation and consumer markets](https://openstax.org/books/principles-marketing/pages/5-1-market-segmentation-and-consumer-markets) — OpenStax · textbook · Beginner · Compare buying behavior with demographic categories. Choose a distinction that changes your pitch.
+
+<details><summary>Check your work</summary>
+
+An online menu without photos is observable. Lost orders are a hypothesis. Give one reason to exclude a shop even if you could reach it.
+
+</details>
+
+## 4. Positioning & value propositions
+
+Pitch the same headphones to a commuter and a remote tutor. Give each a different reason to choose them over their current pair. Ask the listener to repeat the benefit and the trade-off.
+
+1. **★ Required** · [Product positioning](https://openstax.org/books/principles-marketing/pages/5-6-product-positioning) — OpenStax · textbook · Beginner · Compare two alternatives on the two attributes your buyer actually values.
+2. Optional · [The Value Proposition Canvas](https://www.strategyzer.com/library/the-value-proposition-canvas) — Strategyzer · canvas · Beginner · Use the diagram to match one customer problem to a specific offer. Sketch your own copy.
+
+<details><summary>Check your work</summary>
+
+For commuting, demonstrate comfort or noise isolation. For tutoring, play back a microphone sample. Let the buyer describe the difference.
+
+</details>
+
+## 5. Prospecting & cold calls
+
+Role-play a call with a bakery owner. Try “I saw your new wedding menu. Can I ask how you show designs to customers?” Repeat with a rushed buyer. End politely if they decline.
+
+1. **★ Required** · [Cold calling scripts and examples](https://www.salesforce.com/blog/sales/cold-calling-scripts/) — Salesforce · guide · Beginner · Rewrite one opener in your own words. Practice the first reply without a script.
+
+<details><summary>Check your work</summary>
+
+Your first sentence should explain why you chose this business. A clear refusal ends the call. Rehearse a brief thank-you without a second pitch.
+
+</details>
+
+## 6. Outreach & marketing experiments
+
+Draft a post showing a searchable cake catalog and a 50-word direct message offering a sample. Test both with willing readers. Ask what they would do next. Revise the least clear line.
+
+1. **★ Required** · [How to write a sales email](https://blog.hubspot.com/sales/how-to-write-a-sales-email) — HubSpot · guide · Beginner · Draft an observation, a reason to care and a single request.
+2. Optional · [Cold email calls to action](https://www.gong.io/blog/this-surprising-cold-email-cta-will-help-you-book-a-lot-more-meetings) — Gong · guide · Beginner · Compare asking for interest with asking for time. Treat the vendor data as a hypothesis for your audience.
+3. Optional · [Measuring advertising effectiveness](https://openstax.org/books/principles-marketing/pages/14-3-the-use-of-metrics-to-measure-advertising-campaign-effectiveness) — OpenStax · textbook · Beginner · Pick a metric tied to qualified enquiries and explain why views alone can mislead.
+
+<details><summary>Check your work</summary>
+
+Count replies that express a need or ask a relevant question. Compare replies per message within the same channel. A post view and a delivered message have different denominators.
+
+</details>
+
+## 7. Active listening
+
+Ask a partner about a frustrating purchase. Listen without offering a fix. Say “It sounds like the delay mattered more than the price. Did I get that right?” Repeat until they confirm.
+
+1. **★ Required** · [Listening for mutual gain](https://www.pon.harvard.edu/daily/negotiation-skills-daily/listening-skills-for-maximum-success/) — Harvard Program on Negotiation · guide · Beginner · Practice paraphrasing, inquiry and acknowledgment in the same conversation.
+2. Optional · [A first discovery call that went badly](https://www.reddit.com/r/Sales_Professionals/comments/1slkjqh/just_bombed_my_first_call_how_do_i_get_better_at/) — Reddit · Sales Professionals · discussion · Beginner · Read the discussion as peer experience. Pick one suggestion to test in a mock call.
+
+<details><summary>Check your work</summary>
+
+Did the speaker correct you? Quote the correction and show how it changed your next question. A leading question that invites only agreement is weak evidence.
+
+</details>
+
+## 8. Discovery interviews
+
+A bakery replies slowly. Ask “What happened on the last custom order?” If the owner was waiting for a baker, explain why better photos will not fix it. Write the next question you would ask.
+
+1. **★ Required** · [How to talk to users](https://www.ycombinator.com/blog/startup-school-week-1-recap-kevin-hale-and-eric-migicovsky/) — Y Combinator · guide · Beginner · Read Eric Migicovsky’s section. Replace a hypothetical buying question with a question about past behavior.
+2. Optional · [The PULL Quickstart Guide](https://thephysicsofstartups.substack.com/p/the-pull-quickstart-guide) — Rob Snyder · Substack · guide · Beginner · Find the discovery section. Identify the event that made a change worth considering.
+
+<details><summary>Check your work</summary>
+
+Try asking “What happened while you waited for confirmation?” Find out how often this happens before estimating lost orders.
+
+</details>
+
+## 9. Qualification & priorities
+
+Review three buyers. One has a deadline and budget, one has no recurring problem, one needs a partner’s approval. Choose a next step and write the missing evidence for each.
+
+1. **★ Required** · [Guide to sales qualification](https://blog.hubspot.com/sales/ultimate-guide-to-sales-qualification) — HubSpot · guide · Intermediate · Pick questions that reveal need, authority and timing without making the conversation feel like a form.
+
+<details><summary>Check your work</summary>
+
+A deadline and budget justify checking fit. Pause the case without recurring need unless a one-off outcome matters. Invite the partner to review the sample with permission.
+
+</details>
+
+## 10. Pitching & live demos
+
+Demo a catalog in 90 seconds. Let the owner find a flavour without help. Record where they hesitate and remove one unnecessary step. End by asking what would prevent adoption.
+
+1. **★ Required** · [How to create a product demo](https://trailhead.salesforce.com/content/learn/modules/product-demos-quick-look/how-to-create-a-product-demo) — Salesforce Trailhead · guide · Intermediate · Plan the story around a task the buyer already performs. Use the lesson text without signing in.
+
+<details><summary>Check your work</summary>
+
+The owner should complete the task unaided. If you guided every click, repeat with a new flavour and stay silent.
+
+</details>
+
+## 11. Pricing & proposals
+
+Five hours at ₹400 plus ₹500 travel costs ₹2,500. Quote ₹3,000 for ten photos. Work out the surplus before overhead and what happens if editing takes two extra hours. Rewrite the revision terms.
+
+1. **★ Required** · [Pricing strategies](https://stripe.com/resources/more/strategy-of-pricing) — Stripe · guide · Intermediate · Compare cost-based and value-based pricing. Explain how each could change the same quote.
+2. Optional · [Pricing strategies for new products](https://openstax.org/books/principles-marketing/pages/12-4-pricing-strategies-for-new-products) — OpenStax · textbook · Intermediate · Decide when a low introductory price could set the wrong expectation.
+
+<details><summary>Check your work</summary>
+
+₹3,000 minus ₹2,500 leaves ₹500 before overhead. Two extra hours add ₹800, leaving a ₹300 shortfall. Specify included revisions and agree on extra fees before doing more work.
+
+</details>
+
+## 12. Handling objections
+
+Have a partner say “Too expensive” with a hidden reason such as cash flow, a competing offer or uncertain value. Ask one neutral question before answering. Replay the exchange with a different reason.
+
+1. **★ Required** · [Common objections and responses](https://blog.hubspot.com/sales/handling-common-sales-objections) — HubSpot · guide · Intermediate · Choose one objection and write a response that gives the buyer room to disagree.
+2. Optional · [Jeremy Miner on “I need to think about it”](https://threadreaderapp.com/thread/1812661786254233969.html) — X via Thread Reader · thread · Intermediate · Read the July 15, 2024 X thread. Rewrite a defensive response as an invitation to clarify.
+3. Optional · [Sales role-play exercises](https://blog.hubspot.com/sales/sales-negotiation-role-play-exercises) — HubSpot · guide · Intermediate · Swap buyer and seller roles. Ask the observer to quote the exact line that changed the conversation.
+
+<details><summary>Check your work</summary>
+
+Try “What are you comparing it with?” Address the specific concern, then ask whether anything remains unresolved. A firm no ends the discussion.
+
+</details>
+
+## 13. Negotiation & trade-offs
+
+A client has ₹2,400 for a ₹3,000 package. Recalculate delivery cost for a smaller shoot. Offer two feasible scopes and explain when you would walk away.
+
+1. **★ Required** · [BATNA and sources of bargaining power](https://www.pon.harvard.edu/daily/batna/negotiation-skills-three-sources-of-power-at-the-bargaining-table/) — Harvard Program on Negotiation · guide · Intermediate · Write down your best alternative to a negotiated agreement and estimate the buyer’s alternative.
+2. Optional · [Making concessions in negotiation](https://www.pon.harvard.edu/daily/negotiation-skills-daily/negotiating-for-greater-equity-and-diversity-in-the-workplace-nb/) — Harvard Program on Negotiation · guide · Intermediate · Practice linking a change in price to a change in scope or delivery flexibility.
+
+<details><summary>Check your work</summary>
+
+At four hours plus ₹500 travel, cost is ₹2,100. At five hours it is ₹2,500. The ₹2,400 budget only works for the shorter option if overhead and required profit fit the remaining ₹300.
+
+</details>
+
+## 14. Closing & follow-up
+
+Ask “Does this scope work for you?” Branch into yes, no and partner approval. Write a four-line recap for the last case with a decision owner, an open issue and an agreed follow-up date.
+
+1. **★ Required** · [Sales closing techniques](https://blog.hubspot.com/sales/how-to-close) — HubSpot · guide · Intermediate · Choose a direct question and a summary close. Remove any pressure based on invented deadlines.
+2. Optional · [Business email templates](https://blog.hubspot.com/sales/sales-email-templates-to-get-and-keep-buyers-attention) — HubSpot · guide · Intermediate · Adapt a follow-up to the buyer’s own words and delete every unsupported claim.
+
+<details><summary>Check your work</summary>
+
+A useful recap names the decision, what is still open, who owns it and when to reconnect. For a clear no, acknowledge it and stop.
+
+</details>
+
+## 15. Delivery, retention & referrals
+
+Hand off the photo folder and observe the first product search. If the staff struggle, fix the handoff. If they succeed, ask whether they would introduce you to another shop with the same need.
+
+1. **★ Required** · [Customer onboarding](https://blog.hubspot.com/service/customer-onboarding) — HubSpot · guide · Intermediate · Design a welcome message, a first successful task and a check-in question.
+
+<details><summary>Check your work</summary>
+
+A downloaded folder is delivery. A staff member finding the correct photo unaided is evidence of use. Ask for feedback before requesting an introduction.
+
+</details>
+
+## 16. Pipeline & win-loss analysis
+
+For 40 contacts, 10 replies, 5 calls, 3 proposals and 1 win, compute each conversion rate. Interview a lost buyer before blaming price. Design one change and choose a metric to check it.
+
+1. **★ Required** · [Stages of a sales pipeline](https://www.salesforce.com/sales/pipeline/stages/) — Salesforce · guide · Advanced · Build a tracker with stage, buyer evidence, next action and owner. Remove stale opportunities from the forecast.
+2. Optional · [Win-loss interview questions](https://blog.hubspot.com/sales/questions-to-ask-win-loss-review) — HubSpot · guide · Advanced · Select two neutral questions and distinguish a competitor win from no decision.
+
+<details><summary>Check your work</summary>
+
+Replies per contact = 25%. Calls per reply = 50%. Proposals per call = 60%. Wins per proposal ≈ 33.3%. Overall wins per contact = 2.5%. These counts alone cannot tell you why buyers left.
+
+</details>
+
+## 17. Complex B2B deals
+
+A store manager likes your service but head office buys for 12 branches. Map the buyer roles and write a separate proof point for each. Ask who can veto the rollout and what they need to see.
+
+1. **★ Required** · [Buyers and buying situations in B2B markets](https://openstax.org/books/principles-marketing/pages/4-2-buyers-and-buying-situations-in-a-b2b-market) — OpenStax · textbook · Advanced · Identify the buying center and explain how a repeat purchase differs from a first purchase.
+2. Optional · [MEDDPICC questions answered](https://meddicc.com/faqs) — MEDDICC · guide · Advanced · Apply metrics, decision criteria and champion checks to one large opportunity. Mark missing facts as unknown.
+
+<details><summary>Check your work</summary>
+
+Name the user, spending authority and possible blocker. A friendly contact is a potential champion only when they actively help move the decision forward.
+
+</details>
+
+## 18. Selling an AI pilot
+
+Test a support assistant on 20 fictional tickets. Compare manual replies with reviewed drafts for time, errors and cost. Agree on limits before testing. Show one failure and recommend rollout, revision or stopping based on the evidence.
+
+1. **★ Required** · [Generative AI at Work](https://arxiv.org/abs/2304.11771) — Brynjolfsson, Li & Raymond · paper · Advanced · Read the abstract and introduction. Explain why results from one support setting cannot guarantee a buyer’s savings.
+
+<details><summary>Check your work</summary>
+
+Report errors as counts out of 20 and include human review time. With 20 cases, a single error changes the rate by 5 percentage points. Explain what still needs testing before a wider rollout.
+
+</details>
